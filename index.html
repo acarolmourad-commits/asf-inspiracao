@@ -54,18 +54,18 @@ footer{text-align:center;padding:2rem;font-size:.8rem;color:#888}
 
 <main>
 <div class="card" style="text-align:center;background:linear-gradient(120deg,#fff0f7,#f3e8ff)"><h2>✨ Frase do dia</h2><p id="frase" style="font-size:1.3rem;font-style:italic;color:var(--roxo);margin:1rem 0"></p><p id="autor" style="color:#888"></p><button onclick="nova()">Outra frase 🔀</button></div>
-<div class="card"><h2>💜 Por que surfamos?</h2><p>"O mar não pergunta seu tamanho, sua idade ou sua cor. Ele só pergunta: você quer?" — entre hoje. Registre a sessão no <a href='https://acarolmourad-commits.github.io/asf-diario/'>ASF Diário</a> e compartilhe na <a href='https://acarolmourad-commits.github.io/asf-comunidade/'>Comunidade</a>.</p></div>
-<div class="card"><h2>🌐 Ecossistema ASF</h2><p>Ganhe XP aqui e veja seu progresso no <a href="https://acarolmourad-commits.github.io/asf-ranking/">ASF Ranking</a>. Explore tudo no <a href="https://acarolmourad-commits.github.io/">Hub ASF</a>.</p></div>
+<div class="card"><h2>💜 Por que surfamos?</h2><p>"O mar não pergunta seu tamanho, sua idade ou sua cor. Ele só pergunta: você quer?" — entre hoje. Registre a sessão no <a href='https://diario.asf.surf/'>ASF Diário</a> e compartilhe na <a href='https://comunidade.asf.surf/'>Comunidade</a>.</p></div>
+<div class="card"><h2>🌐 Ecossistema ASF</h2><p>Ganhe XP aqui e veja seu progresso no <a href="https://ranking.asf.surf/">ASF Ranking</a>. Explore tudo no <a href="https://asf.surf/">Hub ASF</a>.</p></div>
 </main>
 <div class="xp">⭐ XP: <span id="xp">0</span></div>
-<footer>ASF — Associação de Surf Feminino · <a href="https://acarolmourad-commits.github.io/asf-app/">asf-app</a></footer>
+<footer>ASF — Associação de Surf Feminino · <a href="https://asf.surf/">asf-app</a></footer>
 <script>
 const XP=()=>parseInt(localStorage.getItem('asf_xp')||'0');
 function addXP(n){localStorage.setItem('asf_xp',XP()+n);document.getElementById('xp').textContent=XP();}
 document.getElementById('xp').textContent=XP();
 const F=[['Eu não vim ao mundo para caber. Vim para transbordar — como o mar.','ASF'],['As melhores ondas da vida estão do outro lado do medo.','Maya Gabeira (adapt.)'],['O surf me ensinou: toda queda é temporária, toda levantada é escolha.','Carol, fundadora ASF'],['Menina, o oceano também é seu.','ASF Kids'],['Você não precisa de permissão para ser gigante.','ASF'],['Salgada por fora, fortalecida por dentro.','Comunidade ASF']];const d=new Date().getDate()%F.length;document.getElementById('frase').textContent='"'+F[d][0]+'"';document.getElementById('autor').textContent='— '+F[d][1];window.nova=()=>{const f=F[Math.floor(Math.random()*F.length)];document.getElementById('frase').textContent='"'+f[0]+'"';document.getElementById('autor').textContent='— '+f[1];};addXP(3);
 </script>
-<footer style="text-align:center;padding:18px 12px;font-size:12px;color:#567;background:transparent">ASF — Associação de Surf Feminino · <a href="https://acarolmourad-commits.github.io/asf-app/privacidade.html" style="color:#00A8CC">Privacidade</a> · <a href="https://acarolmourad-commits.github.io/asf-app/cookies.html" style="color:#00A8CC">Cookies</a> · <a href="https://acarolmourad-commits.github.io/asf-app/termos-de-uso.html" style="color:#00A8CC">Termos</a></footer>
+<footer style="text-align:center;padding:18px 12px;font-size:12px;color:#567;background:transparent">ASF — Associação de Surf Feminino · <a href="https://asf.surf/privacidade.html" style="color:#00A8CC">Privacidade</a> · <a href="https://asf.surf/cookies.html" style="color:#00A8CC">Cookies</a> · <a href="https://asf.surf/termos-de-uso.html" style="color:#00A8CC">Termos</a></footer>
 <script src="https://acarolmourad-commits.github.io/asf-app/asf-network.js" defer></script>
 </body>
 </html>
